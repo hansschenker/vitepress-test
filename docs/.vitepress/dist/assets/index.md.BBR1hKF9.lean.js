@@ -1,0 +1,1 @@
+import{_ as t,c as a,o as s,ae as i}from"./chunks/framework.Ct-VyANr.js";const c=JSON.parse('{"title":"Samples","description":"","frontmatter":{},"headers":[],"relativePath":"index.md","filePath":"index.md"}'),r={name:"index.md"};function l(n,e,p,o,h,m){return s(),a("div",null,[...e[0]||(e[0]=[i("",2)])])}const d=t(r,[["render",l]]);export{c as __pageData,d as default};

@@ -1,0 +1,9 @@
+node_modules
+.vitepress/dist/client/theme-default/styles/fonts
+.vitepress/dist/client/theme-default/styles/icons   
+.vitepress/dist/client/theme-default/styles/vars
+.vitepress/dist/client/theme-default/layouts
+.vitepress/dist/client/theme-default/components
+.vitepress/dist/client/app.js
+.vitepress/dist/client/config.js
+
